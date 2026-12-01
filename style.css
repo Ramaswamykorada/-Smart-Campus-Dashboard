@@ -1,0 +1,161 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+html{
+    scroll-behavior: smooth;
+}
+body
+{
+    background-color:white;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+.topbar
+{
+    min-width: 82px;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    gap: 20px;
+    padding :15px 4%;
+    background-color: rgb(16, 93, 99);
+    border-bottom: 2px solid white;
+}
+.brand
+{
+
+    display: flex;
+    gap : 12px;
+    align-items: center;
+
+   
+ }
+ .brand-logo
+ {
+    background-color:rgb(9, 134, 176);
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-weight: bolder;
+    font-size: 23px;
+ }
+ .brand h2
+ {
+    color :rgb(9, 134, 176);
+    letter-spacing: 3px;
+
+ }
+ .brand p
+ {
+    color :black;
+    font-size: 12px;
+ } 
+
+nav a
+{
+    color : rgb(0, 0, 0);
+    font-size: 13px;
+    text-decoration: none;
+}
+nav a:hover
+{
+ color: #91a8c5;
+}
+.welcome
+{
+    background-color: rgb(9, 134, 176);
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+.dashboard
+{
+            display: grid;
+            align-items: center;
+            justify-content: space-between;
+             border-radius: 10px;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-auto-rows: 200px;
+            gap: 20px;
+            padding: 30px;
+}
+.page
+{
+    padding: 35px 5%;
+}
+.page p
+{
+color: #91a8c5;
+}
+.heading{
+    display: flex;
+    align-items: center;
+    color: rgb(9, 134, 176);
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.card
+{
+    background-color: rgb(9, 134, 176);
+    color: white;
+    border-radius: 10px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.card:hover
+{
+    border-color: #43f2ff;
+    transform: translateY(-3px);
+}
+
+.card span
+{
+    color: #91a8c5;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.card h1
+{
+    color: #2a4262;
+    font-size: 29px;
+    margin:14px 0 8px;
+}
+.card p
+{
+    color: #91a8c5;
+    font-size: 12px;
+    margin-top: 5px;
+}
+.p
+{
+     padding: 35px 5%;
+}
+.information {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+}
+
+.info-card {
+    background: rgb(9,134,176);
+    color: white;
+    padding: 50px;
+    border-radius: 10px;
+}
+
+footer
+{
+         background-color: lightgray;
+         padding: 10px;
+         text-align: center;
+}
